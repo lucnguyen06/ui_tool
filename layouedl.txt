@@ -1,0 +1,28 @@
++----------------------------------------------------------------------------------------------------+
+| [Icon Khiên]  Flash ROM qua EDL (Qualcomm)                                                         |
+|               Flash ROM (.tgz, .zip) cho thiết bị Xiaomi qua chế độ EDL (9008)                     |
++----------------------------------------------------------------------------------------------------+
+| THIẾT BỊ                                    | THÔNG TIN THIẾT BỊ                      [ Làm mới ]  |
+|                                             |                                                      |
+| Trạng thái:   (•) Đã kết nối                | Model:      Mi 11 (venus)                            |
+| Chế độ:       EDL (9008)                    | OEM:        Xiaomi                                   |
+| Port:         COM6                          | SoC:        Snapdragon 888                           |
+| Chipset:      Qualcomm                      | Firehose:   prog_firehose_8996_ddr.elf               |
+| Serial:       D4A5B7C9                      | Auth:       Đã xác thực                              |
++----------------------------------------------------------------------------------------------------+
+| CHỌN FILE ROM                                                                                      |
+|                                                                                                    |
+| [ D:\ROMs\miui_VENUSGlobal_V14...8f3d5a6e.tgz                  ]  [ Chọn file ]  [ Kiểm tra ]      |
++----------------------------------------------------------------------------------------------------+
+| TÙY CHỌN FLASH                              | AUTH FIREHOSE            | TIẾN TRÌNH                |
+|                                             |                          |                        0% |
+| [v] Auto Reboot   [v] Wipe Dalvik / ART...  | (v) Tự động (Tool...)    | [-----------------------] |
+| [v] Wipe System   [v] Wipe Metadata         |                          |                           |
+| [v] Wipe Data     [v] Wipe MI Account...    | ( ) Chọn thủ công        | [    Bắt đầu Flash      ] |
+| [v] Wipe Cache    [ ] Lock Bootloader       | [ Chọn file .elf ] [Chọn]|                           |
+| [v] Wipe Vendor                             |                          | [         Dừng          ] |
++----------------------------------------------------------------------------------------------------+
+| LOG                                                                                                |
+|                                                                                                    |
+| Chưa có hoạt động...                                                                  [ Xóa log ]  |
++----------------------------------------------------------------------------------------------------+
